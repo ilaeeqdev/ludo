@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Real Ludo Board</title>
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#ddd;
+}
+
+.board{
+    width:600px;
+    height:600px;
+    display:grid;
+    grid-template-columns:repeat(15,1fr);
+    grid-template-rows:repeat(15,1fr);
+    border:6px solid #222;
+    background:white;
+}
+
+.cell{
+    border:1px solid #bbb;
+    box-sizing:border-box;
+}
+
+.home{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+.home-box{
+    width:70%;
+    height:70%;
+    background:white;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:1fr 1fr;
+    gap:15px;
+    padding:15px;
+    border-radius:10px;
+}
+
+.token{
+    border-radius:50%;
+    border:3px solid #333;
+}
+
+.red-home{ background:#e53935; grid-column:1/7; grid-row:1/7;}
+.green-home{ background:#43a047; grid-column:10/16; grid-row:1/7;}
+.yellow-home{ background:#fdd835; grid-column:10/16; grid-row:10/16;}
+.blue-home{ background:#1e88e5; grid-column:1/7; grid-row:10/16;}
+
+.red-token{ background:#e53935;}
+.green-token{ background:#43a047;}
+.yellow-token{ background:#fdd835;}
+.blue-token{ background:#1e88e5;}
+
+.center{
+    grid-column:7/10;
+    grid-row:7/10;
+    background:conic-gradient(
+        #e53935 0deg 90deg,
+        #43a047 90deg 180deg,
+        #fdd835 180deg 270deg,
+        #1e88e5 270deg 360deg
+    );
+}
+
+.path{
+    background:white;
+}
+
+.red-path{ background:#ffcdd2;}
+.green-path{ background:#c8e6c9;}
+.yellow-path{ background:#fff9c4;}
+.blue-path{ background:#bbdefb;}
+
+</style>
+</head>
+<body>
+
+<div class="board">
+
+    <div class="home red-home">
+        <div class="home-box">
+            <div class="token red-token"></div>
+            <div class="token red-token"></div>
+            <div class="token red-token"></div>
+            <div class="token red-token"></div>
+        </div>
+    </div>
+
+    <div class="home green-home">
+        <div class="home-box">
+            <div class="token green-token"></div>
+            <div class="token green-token"></div>
+            <div class="token green-token"></div>
+            <div class="token green-token"></div>
+        </div>
+    </div>
+
+    <div class="home yellow-home">
+        <div class="home-box">
+            <div class="token yellow-token"></div>
+            <div class="token yellow-token"></div>
+            <div class="token yellow-token"></div>
+            <div class="token yellow-token"></div>
+        </div>
+    </div>
+
+    <div class="home blue-home">
+        <div class="home-box">
+            <div class="token blue-token"></div>
+            <div class="token blue-token"></div>
+            <div class="token blue-token"></div>
+            <div class="token blue-token"></div>
+        </div>
+    </div>
+
+   
+    <div class="center"></div>
+
+</div>
+
+</body>
+</html>
